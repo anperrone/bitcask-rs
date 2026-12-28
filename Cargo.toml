@@ -1,0 +1,20 @@
+[package]
+name = "bitcask-rs"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.89"
+description = "A log-structured hash table for fast key/value data: a Rust implementation of the Bitcask storage engine"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/anperrone/bitcask-rs"
+keywords = ["bitcask", "key-value", "storage", "database", "log-structured"]
+categories = ["database-implementations"]
+
+[lib]
+name = "bitcask"
+
+[dependencies]
+crc32fast = "1"
+
+[dev-dependencies]
+tempfile = "3"
